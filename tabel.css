@@ -1,0 +1,73 @@
+td{
+    border: solid 1px;
+    
+
+}
+
+.border{
+    width: 100%;
+    height: 100vh;
+    width: 5%;
+    height: 8vh;
+}
+h2{
+    margin: 0;
+}
+
+.borderless{
+    border: none;
+}
+body{
+    text-align: center;
+}
+div{
+    text-align: left;
+}
+
+.borderlesss{
+    width: 100%;
+    height: 100vh;
+    width: 5%;
+    height: 6vh;
+    border: none;
+}
+
+.naometais{
+    background-color: greenyellow;
+}
+
+.metaisalcalinos{
+    background-color: orange;
+}
+
+.metaisalcalinoster{
+    background-color: yellow;
+}
+
+.metaistrans{
+    background-color: lightcoral;
+}
+
+.outrosmetais{
+    background-color: lightgray;
+}
+
+.semimetais{
+    background-color: lightseagreen;
+}
+
+.halogenios{
+    background-color: lightskyblue;
+}
+
+.gasesnobres{
+    background-color: rgb(3, 129, 187);
+}
+
+.lantan{
+    background-color: aquamarine;
+}
+
+.acti{
+    background-color: pink;
+}
